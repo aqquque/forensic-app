@@ -17,6 +17,10 @@
 ---
 
 ## 🚀 Быстрый старт
+```bash
+git clone https://github.com/ВАШ_ЛОГИН/forensic-app.git
+cd forensic-app
+```
 
 ### Требования
 
